@@ -1,0 +1,1357 @@
+{
+  "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+  "provider": "식품의약품안전처",
+  "source_rows": 30,
+  "date": "2026-12-11",
+  "recipes": [
+    {
+      "id": "12",
+      "name": "취나물 비빔밥 & 청국장 쌈장",
+      "method": "끓이기",
+      "category": "밥·죽",
+      "minutes": 28,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비",
+        "프라이팬",
+        "볼",
+        "체"
+      ],
+      "note": "지어둔 밥을 쓰는 경우의 조리 시간이에요.",
+      "ingredients": [
+        {
+          "name": "밥",
+          "quantity": "210",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "쇠고기",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "취나물",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "12",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "간장",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": true
+        },
+        {
+          "name": "매실액",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "참기름",
+          "quantity": "4",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "참깨",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "소금",
+          "quantity": "0.5",
+          "unit": "g",
+          "estimated": true
+        },
+        {
+          "name": "청국장",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "된장",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "콩가루",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "멸치가루",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "쌀뜨물",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "애호박",
+          "quantity": "7",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "당근",
+          "quantity": "7",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "표고버섯",
+          "quantity": "7",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "호두",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 415.0,
+        "carbs": 73.0,
+        "protein": 10.0,
+        "fat": 9.0
+      },
+      "steps": [
+        "취나물을 데쳐 물기를 짠 다음 썰어서 참기름과 참깨로 무쳐요.",
+        "다진 쇠고기에 양파, 마늘, 간장, 매실즙을 넣고 팬에서 완전히 익혀요. 밥에 취나물과 고기를 섞어요.",
+        "같은 팬에 나머지 채소와 호두를 참기름에 볶아요. 냄비에 쌀뜨물, 청국장, 된장, 콩가루, 멸치가루와 볶은 재료를 넣어 끓여 쌈장을 만들어요.",
+        "취나물밥에 쌈장을 곁들여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=26",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "16",
+      "name": "누룽지 두부 계란죽",
+      "method": "끓이기",
+      "category": "밥·죽",
+      "minutes": 20,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "애호박",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "표고버섯",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "당근",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "누룽지",
+          "quantity": "70",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "순두부",
+          "quantity": "100",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "달걀",
+          "quantity": "50",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "참기름",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "소금",
+          "quantity": "0.5",
+          "unit": "g",
+          "estimated": true
+        },
+        {
+          "name": "참깨",
+          "quantity": "1",
+          "unit": "g",
+          "estimated": true
+        },
+        {
+          "name": "후추",
+          "quantity": "0.25",
+          "unit": "g",
+          "estimated": true
+        }
+      ],
+      "nutrition": {
+        "kcal": 380.0,
+        "carbs": 67.0,
+        "protein": 12.0,
+        "fat": 7.0
+      },
+      "steps": [
+        "애호박, 당근, 표고버섯을 잘게 썰고 누룽지를 작은 조각으로 부숴요.",
+        "냄비에 참기름을 두르고 채소를 볶아요. 누룽지와 물을 넣고 퍼질 때까지 끓여요.",
+        "순두부를 넣고 소금과 후추로 간해요. 볼에 달걀을 풀어 넣고 충분히 익힌 뒤 참깨를 뿌려요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=30",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "17",
+      "name": "칼륨 듬뿍 고구마죽",
+      "method": "끓이기",
+      "category": "밥·죽",
+      "minutes": 40,
+      "tools": [
+        "칼",
+        "도마",
+        "찜기",
+        "믹서",
+        "냄비",
+        "프라이팬"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "고구마",
+          "quantity": "100",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "설탕",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "찹쌀가루",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "200",
+          "unit": "ml",
+          "estimated": false
+        },
+        {
+          "name": "잣",
+          "quantity": "8",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 205.0,
+        "carbs": 35.0,
+        "protein": 3.0,
+        "fat": 6.0
+      },
+      "steps": [
+        "껍질을 벗긴 고구마를 큼직하게 썰어 찜기에서 부드러워질 때까지 익혀요.",
+        "고구마를 곱게 갈아 물과 끓인 뒤 찹쌀가루와 설탕을 넣어 농도와 간을 맞춰요.",
+        "잣을 팬에 살짝 볶고 다져 죽에 섞어요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=31",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "28",
+      "name": "새우 두부 계란찜",
+      "method": "찌기",
+      "category": "반찬",
+      "minutes": 22,
+      "tools": [
+        "칼",
+        "도마",
+        "찜기",
+        "믹서",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "연두부",
+          "quantity": "75",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "새우",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "달걀",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "생크림",
+          "quantity": "13",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "설탕",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "무염버터",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "시금치",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 220.0,
+        "carbs": 3.0,
+        "protein": 14.0,
+        "fat": 17.0
+      },
+      "steps": [
+        "손질한 새우를 끓는 물에 먼저 데쳐요. 찜기로 쓸 냄비를 재사용해요.",
+        "연두부, 달걀, 생크림, 설탕, 녹인 버터를 믹서에 갈고 데친 새우를 섞어 내열 볼에 담아요.",
+        "다진 시금치를 위에 올리고 찜기에서 달걀물이 속까지 익도록 쪄요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=43",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "29",
+      "name": "부추 콩가루 찜",
+      "method": "찌기",
+      "category": "반찬",
+      "minutes": 18,
+      "tools": [
+        "칼",
+        "도마",
+        "볼",
+        "찜기",
+        "면보"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "부추",
+          "quantity": "50",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "날콩가루",
+          "quantity": "7",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "저염간장",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "대파",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "고춧가루",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "요리당",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "참기름",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "참깨",
+          "quantity": "1",
+          "unit": "g",
+          "estimated": true
+        }
+      ],
+      "nutrition": {
+        "kcal": 215.0,
+        "carbs": 20.0,
+        "protein": 14.0,
+        "fat": 9.0
+      },
+      "steps": [
+        "씻은 부추의 물기를 빼고 손가락 길이로 잘라 날콩가루를 고루 묻혀요.",
+        "면보를 깐 찜기에서 부추와 콩가루를 익혀요.",
+        "볼에 저염간장, 파, 마늘, 고춧가루, 요리당, 참기름, 참깨를 섞어 부추에 곁들여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=44",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "31",
+      "name": "방울토마토 소박이",
+      "method": "기타",
+      "category": "반찬",
+      "minutes": 15,
+      "tools": [
+        "칼",
+        "도마",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "방울토마토",
+          "quantity": "150",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "부추",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "고춧가루",
+          "quantity": "4",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "멸치액젓",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "2.5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "매실액",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "설탕",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "2",
+          "unit": "ml",
+          "estimated": false
+        },
+        {
+          "name": "참깨",
+          "quantity": "1",
+          "unit": "g",
+          "estimated": true
+        }
+      ],
+      "nutrition": {
+        "kcal": 45.0,
+        "carbs": 7.0,
+        "protein": 2.0,
+        "fat": 1.0
+      },
+      "steps": [
+        "고춧가루, 멸치액젓, 마늘, 매실액, 설탕, 물과 참깨를 볼에 섞어요.",
+        "부추와 양파를 잘게 썰어 양념에 버무려요.",
+        "씻은 방울토마토의 꼭지를 떼고 윗부분에 십자 칼집을 내요. 틈에 양념한 채소를 채워요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=46",
+      "nutrition_differences": {
+        "carbs": {
+          "preview": 9.0,
+          "book": 7.0
+        }
+      }
+    },
+    {
+      "id": "32",
+      "name": "순두부 사과 소스 오이무침",
+      "method": "기타",
+      "category": "반찬",
+      "minutes": 12,
+      "tools": [
+        "칼",
+        "도마",
+        "믹서",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "오이",
+          "quantity": "70",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "땅콩",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "순두부",
+          "quantity": "40",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "사과",
+          "quantity": "50",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 75.0,
+        "carbs": 10.0,
+        "protein": 4.0,
+        "fat": 2.0
+      },
+      "steps": [
+        "사과와 순두부를 믹서에 갈아 소스를 만들어요.",
+        "오이를 깨끗이 씻고 길게 갈라 씨를 제거한 뒤 어슷하게 썰어요.",
+        "볼에서 오이와 소스를 섞고 잘게 다진 땅콩을 올려요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=47",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "33",
+      "name": "사과 새우 북엇국",
+      "method": "끓이기",
+      "category": "국·찌개",
+      "minutes": 28,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "북어채",
+          "quantity": "25",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "새우",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "사과",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "40",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "표고버섯",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "300",
+          "unit": "ml",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 65.0,
+        "carbs": 2.0,
+        "protein": 12.0,
+        "fat": 1.0
+      },
+      "steps": [
+        "북어채를 물에 헹구고 새우를 손질해요. 양파, 표고버섯, 사과를 가늘게 썰어요.",
+        "냄비에 찬물, 북어채, 새우, 버섯과 양파를 넣고 약 20분 끓여요.",
+        "마지막에 사과를 넣고 국을 마무리해요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=49",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "35",
+      "name": "두부 표고 완자탕",
+      "method": "끓이기",
+      "category": "국·찌개",
+      "minutes": 30,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비",
+        "볼",
+        "접시"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "양파",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "국물용 멸치",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "대파",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "간장",
+          "quantity": "4",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "식초",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "300",
+          "unit": "ml",
+          "estimated": false
+        },
+        {
+          "name": "두부",
+          "quantity": "90",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "달걀",
+          "quantity": "25",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "표고버섯",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "밀가루",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 110.0,
+        "carbs": 9.0,
+        "protein": 9.0,
+        "fat": 4.0
+      },
+      "steps": [
+        "손질한 멸치를 찬물에서 끓여 육수를 내고 건져요. 간장, 양파, 마늘을 넣어 다시 끓여요.",
+        "물기를 짠 두부와 잘게 썬 표고버섯을 볼에서 섞어 완자를 빚어요.",
+        "완자에 밀가루와 달걀물을 입혀 국물에 넣고 속까지 익혀요.",
+        "남은 표고버섯과 대파, 달걀물을 넣어 익히고 마지막에 식초를 더해요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=51",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "36",
+      "name": "저염 된장으로 맛을 낸 황태해장국",
+      "method": "끓이기",
+      "category": "국·찌개",
+      "minutes": 23,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "황태채",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "콩나물",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "무",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "저염된장",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "300",
+          "unit": "ml",
+          "estimated": false
+        },
+        {
+          "name": "청양고추",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 100.0,
+        "carbs": 12.0,
+        "protein": 13.0,
+        "fat": 0.0
+      },
+      "steps": [
+        "황태채를 헹구고 콩나물과 청양고추, 무를 손질해요.",
+        "냄비에서 물과 황태채, 무를 끓여 국물을 내요. 무를 건지고 저염된장을 풀어요.",
+        "콩나물, 다진 마늘과 청양고추를 넣고 뚜껑을 덮어 콩나물이 익을 때까지 끓여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=52",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "37",
+      "name": "된장국",
+      "method": "끓이기",
+      "category": "국·찌개",
+      "minutes": 27,
+      "tools": [
+        "칼",
+        "도마",
+        "프라이팬",
+        "냄비",
+        "믹서"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "두부",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "애느타리버섯",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "감자",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "대파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "된장",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "300",
+          "unit": "ml",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 20.0,
+        "carbs": 3.0,
+        "protein": 2.0,
+        "fat": 0.0
+      },
+      "steps": [
+        "감자와 양파를 얇게 썰고 대파를 송송 썰어요. 애느타리버섯은 팬에 따로 구워요.",
+        "냄비에 된장을 풀고 감자, 양파, 두부를 넣어 충분히 익혀요.",
+        "익힌 재료와 국물 일부를 믹서에 갈아 냄비에 돌려 넣어요. 구운 버섯과 대파를 넣고 다시 끓여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=53",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "38",
+      "name": "표고버섯 청경채국",
+      "method": "끓이기",
+      "category": "국·찌개",
+      "minutes": 20,
+      "tools": [
+        "칼",
+        "도마",
+        "냄비"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "국물용 멸치",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "다시마",
+          "quantity": "1",
+          "unit": "장",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "국간장",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "물",
+          "quantity": "300",
+          "unit": "ml",
+          "estimated": false
+        },
+        {
+          "name": "청경채",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "표고버섯",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 45.0,
+        "carbs": 7.0,
+        "protein": 2.0,
+        "fat": 1.0
+      },
+      "steps": [
+        "표고버섯의 기둥을 떼고 멸치를 손질해요. 기둥, 멸치, 다시마, 양파를 물에 넣어 끓인 뒤 모두 건져요.",
+        "청경채는 짧게 자르고 표고버섯 갓은 얇게 썰어요.",
+        "끓는 육수에 채소와 버섯을 넣고 국간장과 마늘을 더해 익혀요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=54",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "86",
+      "name": "구운가지 닭가슴살 샐러드와 들깨소스",
+      "method": "굽기",
+      "category": "샐러드",
+      "minutes": 25,
+      "tools": [
+        "칼",
+        "도마",
+        "프라이팬",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "닭가슴살",
+          "quantity": "100",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "가지",
+          "quantity": "100",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "잎채소",
+          "quantity": "40",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "올리브유",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "플레인요거트",
+          "quantity": "80",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "레몬즙",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "꿀",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "들깨가루",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 330.0,
+        "carbs": 20.0,
+        "protein": 22.0,
+        "fat": 18.0
+      },
+      "steps": [
+        "다진 양파, 들깨가루, 요거트, 꿀과 레몬즙을 볼에 섞어요.",
+        "가지를 길고 얇게 썰어 기름을 두른 팬에 구워요.",
+        "같은 팬에서 닭가슴살을 속까지 익힌 뒤 가지로 감싸요.",
+        "씻어 물기를 뺀 잎채소에 닭가슴살 가지말이를 얹고 드레싱을 더해요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=104",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "91",
+      "name": "버섯구이와 두부타르타르 소스",
+      "method": "굽기",
+      "category": "반찬",
+      "minutes": 20,
+      "tools": [
+        "칼",
+        "도마",
+        "프라이팬",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "새송이버섯",
+          "quantity": "70",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "올리브유",
+          "quantity": "12",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "치커리",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "연두부",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "오이피클",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "식초",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "레몬즙",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "머스터드",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "꿀",
+          "quantity": "2",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "후추",
+          "quantity": "0.25",
+          "unit": "g",
+          "estimated": true
+        }
+      ],
+      "nutrition": {
+        "kcal": 150.0,
+        "carbs": 18.0,
+        "protein": 8.0,
+        "fat": 5.0
+      },
+      "steps": [
+        "양파와 피클을 잘게 다져 물기를 빼요. 연두부, 다진 재료와 드레싱 양념을 볼에서 섞어요.",
+        "치커리를 씻어 물기를 빼고 새송이버섯을 길게 썰어요.",
+        "팬에서 버섯을 양쪽 모두 굽고 치커리와 두부 소스를 곁들여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=109",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "93",
+      "name": "구운채소와 간장레몬 소스",
+      "method": "굽기",
+      "category": "반찬",
+      "minutes": 18,
+      "tools": [
+        "칼",
+        "도마",
+        "프라이팬",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "가지",
+          "quantity": "20",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "애호박",
+          "quantity": "50",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "새송이버섯",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "발사믹크레마",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "파프리카",
+          "quantity": "6",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "피망",
+          "quantity": "3",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "올리브유",
+          "quantity": "4",
+          "unit": "g",
+          "estimated": true
+        },
+        {
+          "name": "저염간장",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "식초",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "설탕",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "레몬즙",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 175.0,
+        "carbs": 19.0,
+        "protein": 4.0,
+        "fat": 9.0
+      },
+      "steps": [
+        "저염간장, 식초, 설탕과 레몬즙을 볼에 섞어요.",
+        "호박, 가지, 버섯, 양파, 파프리카와 피망을 비슷한 길이로 썰어요.",
+        "채소에 올리브유를 얇게 묻혀 팬에서 굽고 발사믹 크레마와 간장 레몬 소스를 곁들여요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=111",
+      "nutrition_differences": {}
+    },
+    {
+      "id": "95",
+      "name": "치커리샐러드와 올리브 마늘 소스",
+      "method": "기타",
+      "category": "샐러드",
+      "minutes": 10,
+      "tools": [
+        "칼",
+        "도마",
+        "볼"
+      ],
+      "note": "",
+      "ingredients": [
+        {
+          "name": "치커리",
+          "quantity": "30",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "적양배추",
+          "quantity": "15",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "양파",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "당근",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "올리브유",
+          "quantity": "10",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "식초",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "설탕",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        },
+        {
+          "name": "마늘",
+          "quantity": "5",
+          "unit": "g",
+          "estimated": false
+        }
+      ],
+      "nutrition": {
+        "kcal": 170.0,
+        "carbs": 13.0,
+        "protein": 3.0,
+        "fat": 12.0
+      },
+      "steps": [
+        "볼에서 다진 마늘, 올리브유, 식초와 설탕을 섞어 드레싱을 만들어요.",
+        "치커리는 씻어서 물기를 빼고 한입 크기로 잘라요. 적양배추, 양파와 당근은 가늘게 썰어요.",
+        "채소를 담고 드레싱을 더해요."
+      ],
+      "source_url": "https://www.foodsafetykorea.go.kr/api/newDatasetDetail.do?svc_no=COOKRCP01",
+      "book_url": "https://www.foodsafetykorea.go.kr/upload/20170417/20170417053825_1492418305214.pdf#page=113",
+      "nutrition_differences": {}
+    }
+  ]
+}
